@@ -39,7 +39,7 @@ class _AssetTrackerAppState extends State<AssetTrackerApp> {
           seedColor: const Color(0xFF6366F1),
           surface: Colors.white,
         ),
-        scaffoldBackgroundColor: Colors.transparent,
+        scaffoldBackgroundColor: const Color(0xFFF8FAFC),
         textTheme: GoogleFonts.notoSansTcTextTheme(),
         useMaterial3: true,
       ),
